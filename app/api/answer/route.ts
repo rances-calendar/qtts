@@ -1,0 +1,6 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { answer, view } from '../../../lib/game';
+import { openRun, sealRun } from '../../../lib/portable-run';
+import { allowRequest, answerPersistentRun } from '../../../lib/persistent-run';
+export const runtime = 'nodejs';
+export async function POST(req:NextRequest){try{const {runId,response,requestId,level}=await req.json();if(typeof runId!=='string'||typeof response!=='string'||response.length>300||typeof requestId!=='string'||!requestId||requestId.length>100||!Number.isInteger(level))return NextResponse.json({error:'Solicitud inválida'},{status:400});if(process.env.AMPLIFY_BACKEND_URL){const ip=req.headers.get('x-forwarded-for')?.split(',')[0]?.trim()||'unknown';if(!await allowRequest(ip,'play'))return NextResponse.json({error:'Demasiados intentos. Esperá un minuto.'},{status:429});return NextResponse.json(await answerPersistentRun(runId,response,requestId,level))}const {run,issuedAt}=await openRun(runId);answer(run,response,requestId,level);run.id=sealRun(run,issuedAt);return NextResponse.json(view(run))}catch(error){console.error('No se pudo procesar la respuesta',error);return NextResponse.json({error:'No se pudo procesar la respuesta. Intentá de nuevo.'},{status:400})}}

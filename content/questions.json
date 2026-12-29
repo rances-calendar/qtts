@@ -1,0 +1,4142 @@
+[
+  {
+    "id": "q1",
+    "status": "draft",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá: p_ra vida",
+        "hint": "Expresión de entusiasmo",
+        "answer": "pura"
+      },
+      {
+        "prompt": "Completá: p_ra vida",
+        "hint": "Tiene cuatro letras",
+        "answer": "pura"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "status": "draft",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá: ¡Qué ____!",
+        "hint": "Se dice de algo muy bueno",
+        "answer": "tuanis"
+      },
+      {
+        "prompt": "Completá: Todo está ____",
+        "hint": "Equivale a genial",
+        "answer": "tuanis"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "status": "draft",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Cómo se le dice ficticiamente a este bocadillo en el juego?",
+        "hint": "Empieza con g",
+        "answer": "gallito"
+      },
+      {
+        "prompt": "Escribí el nombre del bocadillo de ejemplo",
+        "hint": "Termina en ito",
+        "answer": "gallito"
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "status": "draft",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "En este juego, ¿cuál palabra significa amigo?",
+        "hint": "Elegí la opción corta",
+        "answer": "mae",
+        "options": [
+          "mae",
+          "sol",
+          "casa",
+          "río"
+        ]
+      },
+      {
+        "prompt": "Elegí la palabra de ejemplo para amigo",
+        "hint": "Tiene tres letras",
+        "answer": "mae",
+        "options": [
+          "pan",
+          "mae",
+          "luz",
+          "mar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xl-002",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «¡Wákala!»?",
+        "answer": "Expresión de asco",
+        "options": [
+          "Expresión de sorpresa",
+          "Expresión de miedo",
+          "Expresión de asco",
+          "Expresión de cansancio"
+        ],
+        "hint": "Pensá en una reacción ante algo desagradable."
+      }
+    ]
+  },
+  {
+    "id": "xl-003",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «¿ Al _____?»",
+        "answer": "chile",
+        "hint": "La expresión se usa para: ¿En serio?."
+      }
+    ]
+  },
+  {
+    "id": "xl-004",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «¿Le faltó noche o le sobró ____?»",
+        "answer": "amor",
+        "hint": "La expresión se usa para: Expresión coloquial para usar con alguien que está o parece cansado."
+      }
+    ]
+  },
+  {
+    "id": "xl-005",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «¿Tuanis o manudo/morado?»?",
+        "answer": "Una forma de preguntar si alguien está bien",
+        "options": [
+          "Una forma de preguntar de qué equipo es alguien",
+          "Una forma de preguntar si alguien está bien",
+          "Una forma de preguntar si alguien viene de camino",
+          "Una forma de preguntar si alguien tiene hambre"
+        ],
+        "hint": "Fijate en el tono de saludo de la expresión."
+      }
+    ]
+  },
+  {
+    "id": "xl-006",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Tua_is»",
+        "answer": "Tuanis",
+        "hint": "En este contexto significa: Bien."
+      }
+    ],
+    "baseId": "tuanis"
+  },
+  {
+    "id": "xl-007",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «A _______»",
+        "answer": "cachete",
+        "hint": "La expresión se usa para: En abundancia o en gran cantidad; también puede significar que algo es muy bueno o excelente."
+      }
+    ]
+  },
+  {
+    "id": "xl-008",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Abanico»?",
+        "answer": "Ventilador",
+        "options": [
+          "Ventilador",
+          "Un abanico de mano",
+          "Una ventana abierta",
+          "Un extractor de aire"
+        ],
+        "hint": "Pensá en un aparato que mueve el aire."
+      }
+    ]
+  },
+  {
+    "id": "xl-009",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Abu_las»",
+        "answer": "Abuelas",
+        "hint": "En este contexto significa: Polillas."
+      }
+    ]
+  },
+  {
+    "id": "xl-010",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Muy bueno»?",
+        "answer": "Acachete",
+        "hint": "Empieza con «A» y tiene 8 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-011",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Agarrar la ____»",
+        "answer": "lata",
+        "hint": "La expresión se usa para: Coger el autobús."
+      }
+    ]
+  },
+  {
+    "id": "xl-012",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ag_ja»",
+        "answer": "Aguja",
+        "hint": "En este contexto significa: Barrera para coches (por ejemplo, la de un peaje o un parking)."
+      }
+    ]
+  },
+  {
+    "id": "xl-013",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Parece buena idea o atractivo»?",
+        "answer": "Promete",
+        "hint": "Empieza con «P» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-014",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Apretar»?",
+        "answer": "Besar con lengua",
+        "options": [
+          "Abrazar con fuerza",
+          "Coquetear con alguien",
+          "Besar con lengua",
+          "Besar en la mejilla"
+        ],
+        "hint": "Se usa en un contexto romántico."
+      }
+    ]
+  },
+  {
+    "id": "xl-015",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ar_s»",
+        "answer": "Aros",
+        "hint": "En este contexto significa: Rines de las ruedas de un vehículo."
+      }
+    ]
+  },
+  {
+    "id": "xl-016",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Arrollemos»?",
+        "answer": "Vámonos o avancemos",
+        "options": [
+          "Vámonos o avancemos",
+          "Detengámonos un momento",
+          "Demos la vuelta",
+          "Esperemos a los demás"
+        ],
+        "hint": "Es una invitación a moverse."
+      }
+    ]
+  },
+  {
+    "id": "xl-017",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Aturuzar»?",
+        "answer": "Meter algo a presión",
+        "options": [
+          "Empujar algo suavemente",
+          "Meter algo a presión",
+          "Atar algo con fuerza",
+          "Apretar algo con la mano"
+        ],
+        "hint": "Imaginá un espacio donde casi no cabe nada."
+      }
+    ]
+  },
+  {
+    "id": "xl-018",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Bajo_eado»",
+        "answer": "Bajoneado",
+        "hint": "En este contexto significa: Triste."
+      }
+    ]
+  },
+  {
+    "id": "xl-019",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Cerveza»?",
+        "answer": "Birra",
+        "hint": "Empieza con «B» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-020",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Bomba (rima)»?",
+        "answer": "Rima popular de celebración en Guanacaste",
+        "options": [
+          "Rima popular de celebración en Guanacaste",
+          "Canto religioso de Semana Santa",
+          "Copla improvisada en una boda",
+          "Pregón de un vendedor ambulante"
+        ],
+        "hint": "Pensá en una tradición oral festiva."
+      }
+    ]
+  },
+  {
+    "id": "xl-021",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Bombeta»?",
+        "answer": "Persona que se mete en todo",
+        "options": [
+          "Persona que hace mucho ruido",
+          "Persona que se mete en todo",
+          "Persona que exagera sus logros",
+          "Persona que habla demasiado rápido"
+        ],
+        "hint": "Describe una forma de comportarse."
+      }
+    ]
+  },
+  {
+    "id": "xl-022",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Borraja»?",
+        "answer": "Persona inoportuna y grosera",
+        "options": [
+          "Persona tímida y callada",
+          "Persona que siempre llega tarde",
+          "Persona inoportuna y grosera",
+          "Persona que se mete en todo"
+        ],
+        "hint": "Se usa para criticar una conducta."
+      }
+    ]
+  },
+  {
+    "id": "xl-023",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Brete»?",
+        "answer": "Trabajo",
+        "options": [
+          "Una tarea escolar",
+          "Un negocio propio",
+          "Una jornada pesada",
+          "Trabajo"
+        ],
+        "hint": "Es algo que se hace para ganarse la vida."
+      }
+    ]
+  },
+  {
+    "id": "xl-024",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Cab_llo»",
+        "answer": "Caballo",
+        "hint": "En este contexto significa: Mal conductor."
+      }
+    ]
+  },
+  {
+    "id": "xl-025",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Nostalgia, tristeza»?",
+        "answer": "Cabanga",
+        "hint": "Empieza con «C» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-026",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Cachos»?",
+        "answer": "Cuernos",
+        "options": [
+          "Cachos de pan",
+          "Rizos de pelo",
+          "Cuernos",
+          "Pequeños golpes"
+        ],
+        "hint": "También puede referirse a algo que tienen algunos animales."
+      }
+    ]
+  },
+  {
+    "id": "xl-027",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Caite»?",
+        "answer": "Zapato",
+        "options": [
+          "Sandalia de cuero",
+          "Media gruesa",
+          "Bota de hule",
+          "Zapato"
+        ],
+        "hint": "Es algo que se lleva en los pies."
+      }
+    ]
+  },
+  {
+    "id": "xl-028",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Dulce típico»?",
+        "answer": "Cajeta",
+        "hint": "Empieza con «C» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-029",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Camote»?",
+        "answer": "Persona loca",
+        "options": [
+          "Persona distraída",
+          "Persona loca",
+          "Persona enamorada",
+          "Persona muy cansada"
+        ],
+        "hint": "Se usa para describir a alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-030",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ca_po»",
+        "answer": "Campo",
+        "hint": "En este contexto significa: Espacio o lugar disponible."
+      }
+    ]
+  },
+  {
+    "id": "xl-031",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Canchis Canchis (hacer)»?",
+        "answer": "Tener sexo",
+        "options": [
+          "Besarse con pasión",
+          "Bailar muy pegados",
+          "Coquetear con alguien",
+          "Tener sexo"
+        ],
+        "hint": "Es una expresión íntima."
+      }
+    ]
+  },
+  {
+    "id": "xl-032",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Cantar ________»",
+        "answer": "viajeras",
+        "hint": "La expresión se usa para: Morirse o irse."
+      }
+    ]
+  },
+  {
+    "id": "xl-033",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ta_iz»",
+        "answer": "Tapiz",
+        "hint": "En este contexto significa: Borracho."
+      }
+    ]
+  },
+  {
+    "id": "xl-034",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Niño (pero despectivamente)»?",
+        "answer": "Carajillo",
+        "hint": "Empieza con «C» y tiene 9 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-035",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Carebarro»?",
+        "answer": "Persona descarada",
+        "options": [
+          "Persona de mal humor",
+          "Persona muy tímida",
+          "Persona mal vestida",
+          "Persona descarada"
+        ],
+        "hint": "Se refiere a la actitud de alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-036",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ca_ga»",
+        "answer": "Carga",
+        "hint": "En este contexto significa: Alguien que hace cosas admirables."
+      }
+    ]
+  },
+  {
+    "id": "xl-037",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Carreta»?",
+        "answer": "Persona lenta",
+        "options": [
+          "Persona muy terca",
+          "Persona lenta",
+          "Persona que trabaja mucho",
+          "Persona que presume demasiado"
+        ],
+        "hint": "Describe el ritmo de alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-038",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Casado»?",
+        "answer": "Plato con arroz, frijoles y acompañamientos",
+        "options": [
+          "El esposo de alguien",
+          "Una comida solo de arroz y huevo",
+          "Plato con arroz, frijoles y acompañamientos",
+          "Un plato de sopa con verduras"
+        ],
+        "hint": "Pensá en un almuerzo típico."
+      }
+    ]
+  },
+  {
+    "id": "xl-039",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chamuco»?",
+        "answer": "Demonio",
+        "options": [
+          "Fantasma",
+          "Brujo",
+          "Duende",
+          "Demonio"
+        ],
+        "hint": "Pensá en un personaje sobrenatural."
+      }
+    ]
+  },
+  {
+    "id": "xl-040",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Expresión utilizada para pedir más tiempo para hacer algo»?",
+        "answer": "Chance",
+        "hint": "Empieza con «C» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-041",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chanchos»?",
+        "answer": "Personas desagradables",
+        "options": [
+          "Personas desordenadas",
+          "Personas desagradables",
+          "Personas glotonas",
+          "Personas descuidadas"
+        ],
+        "hint": "Se usa como insulto."
+      }
+    ]
+  },
+  {
+    "id": "xl-042",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Chanc_etudo»",
+        "answer": "Chancletudo",
+        "hint": "En este contexto significa: Persona de poca educación."
+      }
+    ]
+  },
+  {
+    "id": "xl-043",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Casa, hogar»?",
+        "answer": "Chante",
+        "hint": "Empieza con «C» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-044",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chema»?",
+        "answer": "Camiseta",
+        "options": [
+          "Camiseta",
+          "Camisa de botones",
+          "Suéter",
+          "Chaqueta ligera"
+        ],
+        "hint": "Es una prenda de vestir."
+      }
+    ]
+  },
+  {
+    "id": "xl-045",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ch_pe»",
+        "answer": "Chepe",
+        "hint": "En este contexto significa: San José, capital de Costa Rica."
+      }
+    ]
+  },
+  {
+    "id": "xl-046",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chepo»?",
+        "answer": "Chismoso",
+        "options": [
+          "Policía",
+          "Vigilante",
+          "Chismoso",
+          "Persona curiosa"
+        ],
+        "hint": "Pensá en alguien que se entera de todo."
+      }
+    ]
+  },
+  {
+    "id": "xl-047",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chimar»?",
+        "answer": "Rozar o lastimar la piel",
+        "options": [
+          "Pellizcar a alguien",
+          "Rascar una picadura",
+          "Golpear con el codo",
+          "Rozar o lastimar la piel"
+        ],
+        "hint": "Puede pasar con ropa que roza demasiado."
+      }
+    ]
+  },
+  {
+    "id": "xl-048",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Chinc_orro»",
+        "answer": "Chinchorro",
+        "hint": "En este contexto significa: Lugar feo, antro."
+      }
+    ]
+  },
+  {
+    "id": "xl-049",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Mimar»?",
+        "answer": "Chinear",
+        "hint": "Empieza con «C» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-050",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chingo»?",
+        "answer": "Desnudo",
+        "options": [
+          "Con ropa muy corta",
+          "Sin zapatos",
+          "Desnudo",
+          "Con el pelo muy corto"
+        ],
+        "hint": "Describe cómo va vestida una persona."
+      }
+    ]
+  },
+  {
+    "id": "xl-051",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Chiq_ito»",
+        "answer": "Chiquito",
+        "hint": "En este contexto significa: Niño."
+      }
+    ]
+  },
+  {
+    "id": "xl-052",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Muy bueno»?",
+        "answer": "Chiva",
+        "hint": "Empieza con «C» y tiene 5 letras. y lo suelen decir las chicas fresas"
+      }
+    ]
+  },
+  {
+    "id": "xl-053",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chochosca»?",
+        "answer": "Dinero",
+        "options": [
+          "Deuda",
+          "Dinero",
+          "Vuelto",
+          "Propina"
+        ],
+        "hint": "Se relaciona con lo que llevás en la billetera."
+      }
+    ]
+  },
+  {
+    "id": "xl-054",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Choza»?",
+        "answer": "La casa de alguien",
+        "options": [
+          "Una casa pequeña de madera",
+          "El cuarto de alguien",
+          "La casa de alguien",
+          "Una casa abandonada"
+        ],
+        "hint": "Pensá en dónde vive alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-055",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chuchinga»?",
+        "answer": "Persona dominada por su pareja",
+        "options": [
+          "Persona demasiado celosa",
+          "Persona muy enamorada",
+          "Persona que evita comprometerse",
+          "Persona dominada por su pareja"
+        ],
+        "hint": "Habla de una dinámica de pareja."
+      }
+    ]
+  },
+  {
+    "id": "xl-056",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chueca»?",
+        "answer": "Torcida o desviada",
+        "options": [
+          "Torcida o desviada",
+          "Rota por la mitad",
+          "Muy estrecha",
+          "Floja o inestable"
+        ],
+        "hint": "Puede describir algo que no está recto."
+      }
+    ]
+  },
+  {
+    "id": "xl-057",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Chu_che»",
+        "answer": "Chunche",
+        "hint": "En este contexto significa: Palabra que se utiliza cuando se desconoce o se olvida el nombre exacto de un objeto."
+      }
+    ]
+  },
+  {
+    "id": "xl-058",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Trastos»?",
+        "answer": "Chunches",
+        "hint": "Empieza con «C» y tiene 8 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-059",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Chuzo»?",
+        "answer": "Algo de lujo",
+        "options": [
+          "Algo muy caro",
+          "Algo recién comprado",
+          "Algo muy grande",
+          "Algo de lujo"
+        ],
+        "hint": "Se dice con admiración."
+      }
+    ]
+  },
+  {
+    "id": "xl-060",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Cl_ta»",
+        "answer": "Cleta",
+        "hint": "Vehículo de dos ruedas impulsado por pedales."
+      }
+    ]
+  },
+  {
+    "id": "xl-061",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Manta»?",
+        "answer": "Cobija",
+        "hint": "Empieza con «C» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-062",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Codo»?",
+        "answer": "Persona tacaña",
+        "options": [
+          "Persona endeudada",
+          "Persona ahorrativa",
+          "Persona tacaña",
+          "Persona que pide prestado"
+        ],
+        "hint": "Se refiere a cómo alguien maneja su dinero."
+      }
+    ]
+  },
+  {
+    "id": "xl-063",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Col_cho»",
+        "answer": "Colacho",
+        "hint": "En este contexto significa: Papá Noel."
+      }
+    ]
+  },
+  {
+    "id": "xl-064",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Colgar las _____»",
+        "answer": "tenis",
+        "hint": "La expresión se usa para: Morir o irse."
+      }
+    ]
+  },
+  {
+    "id": "xl-065",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Colocho/a»?",
+        "answer": "Persona de pelo rizado",
+        "options": [
+          "Persona de pelo largo",
+          "Persona de pelo rizado",
+          "Persona de pelo claro",
+          "Persona de pelo enredado"
+        ],
+        "hint": "Describe el cabello."
+      }
+    ]
+  },
+  {
+    "id": "xl-066",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Com_as»",
+        "answer": "Compas",
+        "hint": "En este contexto significa: Colegas, amigos."
+      }
+    ]
+  },
+  {
+    "id": "xl-067",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Con _____»",
+        "answer": "Gusto",
+        "hint": "La expresión se usa para: Frase cortés que se utiliza para expresar disposición o agrado al hacer algo por alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-068",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Concha»?",
+        "answer": "Caparazón o cubierta",
+        "options": [
+          "Caparazón o cubierta",
+          "La parte interna de una fruta",
+          "Una cáscara muy delgada",
+          "Una concha marina comestible"
+        ],
+        "hint": "Pensá en algo que protege por fuera."
+      }
+    ]
+  },
+  {
+    "id": "xl-069",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Corr_rse»",
+        "answer": "Correrse",
+        "hint": "En este contexto significa: Moverse de lugar."
+      }
+    ]
+  },
+  {
+    "id": "xl-070",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Cuca»?",
+        "answer": "Cabeza",
+        "options": [
+          "Cara",
+          "Cuello",
+          "Cabeza",
+          "Nuca"
+        ],
+        "hint": "Es una parte del cuerpo."
+      }
+    ]
+  },
+  {
+    "id": "xl-071",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Cuchara»?",
+        "answer": "Persona buena para cocinar",
+        "options": [
+          "Persona que come mucho",
+          "Persona que trabaja en cocina",
+          "Persona que prepara postres",
+          "Persona buena para cocinar"
+        ],
+        "hint": "Pensá en una habilidad culinaria."
+      }
+    ]
+  },
+  {
+    "id": "xl-072",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Cuerero»?",
+        "answer": "Hombre que liga con mujeres consideradas feas",
+        "options": [
+          "Hombre que liga con mujeres consideradas feas",
+          "Hombre que presume de sus conquistas",
+          "Hombre que evita comprometerse",
+          "Hombre que coquetea con todas"
+        ],
+        "hint": "Se usa para hablar de conquistas amorosas."
+      }
+    ]
+  },
+  {
+    "id": "xl-073",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Cuero»?",
+        "answer": "Mujer considerada fea",
+        "options": [
+          "Mujer con mucha experiencia",
+          "Mujer considerada fea",
+          "Mujer que viste elegante",
+          "Mujer de carácter fuerte"
+        ],
+        "hint": "Es un calificativo despectivo."
+      }
+    ]
+  },
+  {
+    "id": "xl-074",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Cuidado ______»",
+        "answer": "pierde",
+        "hint": "La expresión se usa para: Frase que se usa cuando algo es muy facil."
+      }
+    ]
+  },
+  {
+    "id": "xl-075",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Cu_ta»",
+        "answer": "Cuita",
+        "hint": "En este contexto significa: Caca de pájaro."
+      }
+    ]
+  },
+  {
+    "id": "xl-076",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Culindingo»?",
+        "answer": "Hombre afeminado",
+        "options": [
+          "Hombre afeminado",
+          "Hombre muy presumido",
+          "Hombre muy tímido",
+          "Hombre que baila mucho"
+        ],
+        "hint": "Es un término despectivo sobre la apariencia."
+      }
+    ]
+  },
+  {
+    "id": "xl-077",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Dar por la ____»",
+        "answer": "nuca",
+        "hint": "La expresión se usa para: Pagar mucho dinero por algo."
+      }
+    ]
+  },
+  {
+    "id": "xl-078",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Dar un ____»",
+        "answer": "yeyo",
+        "hint": "La expresión se usa para: Dar un bajón."
+      }
+    ]
+  },
+  {
+    "id": "xl-079",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Del _______»",
+        "answer": "antiguo",
+        "hint": "La expresión se usa para: Referencia a un lugar que antes existía para dar direcciones."
+      }
+    ]
+  },
+  {
+    "id": "xl-080",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Deme un _____»",
+        "answer": "toque",
+        "hint": "La expresión se usa para: Deme un momento."
+      }
+    ]
+  },
+  {
+    "id": "xl-081",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Despa_ayar»",
+        "answer": "Despapayar",
+        "hint": "En este contexto significa: Romper."
+      }
+    ]
+  },
+  {
+    "id": "xl-082",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Devolverse los ________»",
+        "answer": "peluches",
+        "hint": "La expresión se usa para: Se utiliza esta expresión cuando una pareja se pelea o se separa."
+      }
+    ]
+  },
+  {
+    "id": "xl-083",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Diay»?",
+        "answer": "Muletilla usada en muchas situaciones",
+        "options": [
+          "Una forma de decir adiós",
+          "Una forma de pedir perdón",
+          "Una expresión de enojo",
+          "Muletilla usada en muchas situaciones"
+        ],
+        "hint": "Su sentido cambia según el tono."
+      }
+    ]
+  },
+  {
+    "id": "xl-084",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Di_ha»",
+        "answer": "Dicha",
+        "hint": "En este contexto significa: Suerte."
+      }
+    ]
+  },
+  {
+    "id": "xl-085",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Echarle los perros a _______»",
+        "answer": "alguien",
+        "hint": "La palabra que falta empieza con «A»."
+      }
+    ]
+  },
+  {
+    "id": "xl-086",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Echarle el ______»",
+        "answer": "cuento",
+        "hint": "La expresión se usa para: Coquetear."
+      }
+    ]
+  },
+  {
+    "id": "xl-087",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «El burro hablando de ______»",
+        "answer": "orejas",
+        "hint": "La expresión se usa para: Expresión equivalente a la española «Ver la paja en el ojo ajeno»."
+      }
+    ]
+  },
+  {
+    "id": "xl-088",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Embarrialado»?",
+        "answer": "Lleno de barro o enredado",
+        "options": [
+          "Lleno de barro o enredado",
+          "Muy mojado por la lluvia",
+          "Cubierto de polvo",
+          "Difícil de entender"
+        ],
+        "hint": "Puede describir un camino o un asunto complicado."
+      }
+    ]
+  },
+  {
+    "id": "xl-089",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Empapayarse»?",
+        "answer": "Reírse mucho",
+        "options": [
+          "Avergonzarse mucho",
+          "Reírse mucho",
+          "Hablar sin parar",
+          "Quedarse dormido"
+        ],
+        "hint": "Describe una reacción de alegría."
+      }
+    ]
+  },
+  {
+    "id": "xl-090",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Enjachar»?",
+        "answer": "Poner mala cara",
+        "options": [
+          "Mirar fijamente",
+          "Evitar la mirada",
+          "Poner mala cara",
+          "Sonreír con ironía"
+        ],
+        "hint": "Tiene que ver con una expresión del rostro."
+      }
+    ]
+  },
+  {
+    "id": "xl-091",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Espantar la ____»",
+        "answer": "mula",
+        "hint": "La expresión se usa para: Irse a algún lado."
+      }
+    ]
+  },
+  {
+    "id": "xl-092",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Está ________»",
+        "answer": "caliente",
+        "hint": "La expresión se usa para: Hacer calor."
+      }
+    ]
+  },
+  {
+    "id": "xl-093",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Está pal _____»",
+        "answer": "tigre",
+        "hint": "La expresión se usa para: Se dice de alguien que está muy desanimado o en mal estado."
+      }
+    ]
+  },
+  {
+    "id": "xl-094",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Está _____________»",
+        "answer": "reventadísimo",
+        "hint": "La expresión se usa para: Alguien es muy guapo, está bueno."
+      }
+    ]
+  },
+  {
+    "id": "xl-095",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Estar __________»",
+        "answer": "arratonado",
+        "hint": "La expresión se usa para: Tener dolores musculares."
+      }
+    ]
+  },
+  {
+    "id": "xl-096",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Estar de manteles ______»",
+        "answer": "largos",
+        "hint": "La expresión se usa para: Estar de celebración."
+      }
+    ]
+  },
+  {
+    "id": "xl-097",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Estar detrás del ____»",
+        "answer": "palo",
+        "hint": "La expresión se usa para: No entender lo que pasa."
+      }
+    ]
+  },
+  {
+    "id": "xl-098",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Fachudo»?",
+        "answer": "Tener mala apariencia",
+        "options": [
+          "Estar muy cansado",
+          "Vestir de forma extravagante",
+          "Tener mala apariencia",
+          "Tener el pelo despeinado"
+        ],
+        "hint": "Describe cómo se ve alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-099",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Fa_a»",
+        "answer": "Faja",
+        "hint": "En este contexto significa: Cinturón."
+      }
+    ]
+  },
+  {
+    "id": "xl-100",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Trago de licor»?",
+        "answer": "Farolazo",
+        "hint": "Empieza con «F» y tiene 8 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-101",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Feria»?",
+        "answer": "Algo recibido de regalo",
+        "options": [
+          "El cambio de una compra",
+          "Algo recibido de regalo",
+          "La ganancia de una venta",
+          "Una oferta especial"
+        ],
+        "hint": "Pensá en algo que no pagaste."
+      }
+    ]
+  },
+  {
+    "id": "xl-102",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Fi_o»",
+        "answer": "Filo",
+        "hint": "En este contexto significa: Hambre."
+      }
+    ]
+  },
+  {
+    "id": "xl-103",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Grupo de amigos, pandilla»?",
+        "answer": "Gallada",
+        "hint": "Empieza con «G» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-104",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Gallo _____»",
+        "answer": "Pinto",
+        "hint": "La expresión se usa para: Plato típico costarricense de arroz y frijoles mezclados y cocinados juntos."
+      }
+    ]
+  },
+  {
+    "id": "xl-105",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Gallo ______»",
+        "answer": "tapado",
+        "hint": "La expresión se usa para: Persona con habilidad inesperada."
+      }
+    ]
+  },
+  {
+    "id": "xl-106",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Lluvia débil»?",
+        "answer": "Garúa",
+        "hint": "Empieza con «G» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-107",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Goma»?",
+        "answer": "Resaca",
+        "options": [
+          "Sueño acumulado",
+          "Dolor de cabeza",
+          "Malestar por la comida",
+          "Resaca"
+        ],
+        "hint": "Pensá en el día después de beber."
+      }
+    ]
+  },
+  {
+    "id": "xl-108",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Gord_tos»",
+        "answer": "Gorditos",
+        "hint": "En este contexto significa: Grasa de las carnes (comida)."
+      }
+    ]
+  },
+  {
+    "id": "xl-109",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Escalera»?",
+        "answer": "Grada",
+        "hint": "Empieza con «G» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-110",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Guácala»?",
+        "answer": "Expresión de asco",
+        "options": [
+          "Expresión de sorpresa",
+          "Expresión de enojo",
+          "Expresión de asco",
+          "Expresión de miedo"
+        ],
+        "hint": "Pensá en algo que causa desagrado."
+      }
+    ]
+  },
+  {
+    "id": "xl-111",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Guachiman»?",
+        "answer": "Persona que cuida carros y pide una propina",
+        "options": [
+          "Persona que vigila una casa",
+          "Persona que cobra el estacionamiento",
+          "Persona que dirige el tránsito",
+          "Persona que cuida carros y pide una propina"
+        ],
+        "hint": "Se relaciona con dejar el carro estacionado."
+      }
+    ]
+  },
+  {
+    "id": "xl-112",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Guatear»?",
+        "answer": "Bañar",
+        "options": [
+          "Bañar",
+          "Mojar con agua",
+          "Lavar la ropa",
+          "Darse un chapuzón"
+        ],
+        "hint": "Tiene que ver con el agua y la limpieza."
+      }
+    ]
+  },
+  {
+    "id": "xl-113",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Güila»?",
+        "answer": "Persona joven",
+        "options": [
+          "Niña pequeña",
+          "Persona joven",
+          "Mujer adulta",
+          "Persona muy inquieta"
+        ],
+        "hint": "Habla de la edad de alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-114",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Hab_ada»",
+        "answer": "Hablada",
+        "hint": "En este contexto significa: Labia."
+      }
+    ]
+  },
+  {
+    "id": "xl-115",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Hablar ____»",
+        "answer": "paja",
+        "hint": "La expresión se usa para: Decir tonterías o cosas sin importancia."
+      }
+    ]
+  },
+  {
+    "id": "xl-116",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Harina»?",
+        "answer": "Dinero",
+        "options": [
+          "Dinero",
+          "Harina para cocinar",
+          "Comida preparada",
+          "Propina"
+        ],
+        "hint": "Puede referirse a algo que se gana trabajando."
+      }
+    ]
+  },
+  {
+    "id": "xl-117",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Hasta al mejor mono se le cae el ______»",
+        "answer": "sapote",
+        "hint": "La expresión se usa para: Todos metemos la pata."
+      }
+    ]
+  },
+  {
+    "id": "xl-118",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Hay que ver a ___»",
+        "answer": "ver",
+        "hint": "La expresión se usa para: Hay que observar cómo resulta."
+      }
+    ]
+  },
+  {
+    "id": "xl-119",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Hueco»?",
+        "answer": "Bache en la calle",
+        "options": [
+          "Túnel corto",
+          "Alcantarilla abierta",
+          "Espacio entre dos edificios",
+          "Bache en la calle"
+        ],
+        "hint": "Pensá en un problema al manejar."
+      }
+    ]
+  },
+  {
+    "id": "xl-120",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Huevos ________»",
+        "answer": "pateados",
+        "hint": "La expresión se usa para: Huevos revueltos."
+      }
+    ]
+  },
+  {
+    "id": "xl-121",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Ir en ________»",
+        "answer": "carreras",
+        "hint": "La expresión se usa para: Ir con prisa."
+      }
+    ]
+  },
+  {
+    "id": "xl-122",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Irse al ______»",
+        "answer": "guindo",
+        "hint": "La expresión se usa para: Caer por un barranco."
+      }
+    ]
+  },
+  {
+    "id": "xl-123",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Irse en _____»",
+        "answer": "todas",
+        "hint": "La expresión se usa para: Creer algo sin cuestionarlo."
+      }
+    ]
+  },
+  {
+    "id": "xl-124",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Cara»?",
+        "answer": "Jacha",
+        "hint": "Empieza con «J» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-125",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Jalar»?",
+        "answer": "Irse o venir",
+        "options": [
+          "Tirar de algo",
+          "Irse o venir",
+          "Mudarse de casa",
+          "Salir sin avisar"
+        ],
+        "hint": "El contexto indica una dirección de movimiento."
+      }
+    ]
+  },
+  {
+    "id": "xl-126",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Jalar ______»",
+        "answer": "güeiso",
+        "hint": "La expresión se usa para: Irse o retirarse."
+      }
+    ]
+  },
+  {
+    "id": "xl-127",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Jalarse una _____»",
+        "answer": "torta",
+        "hint": "La expresión se usa para: Tener un hijo no buscado."
+      }
+    ]
+  },
+  {
+    "id": "xl-128",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Jalea»?",
+        "answer": "Mermelada",
+        "options": [
+          "Mermelada",
+          "Dulce de leche",
+          "Miel espesa",
+          "Postre de frutas"
+        ],
+        "hint": "Se puede untar en pan."
+      }
+    ]
+  },
+  {
+    "id": "xl-129",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Juega de ____»",
+        "answer": "viva",
+        "hint": "La expresión se usa para: Engreído."
+      }
+    ]
+  },
+  {
+    "id": "xl-130",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «La cereza del ______»",
+        "answer": "pastel",
+        "hint": "La expresión se usa para: Lo ultimo que podia pasar."
+      }
+    ]
+  },
+  {
+    "id": "xl-131",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «La hora ____»",
+        "answer": "tica",
+        "hint": "La palabra que falta empieza con «T»."
+      }
+    ]
+  },
+  {
+    "id": "xl-132",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «La ____»",
+        "answer": "sele",
+        "hint": "La palabra que falta empieza con «S»."
+      }
+    ]
+  },
+  {
+    "id": "xl-133",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «La última chupada del _____»",
+        "answer": "mango",
+        "hint": "La expresión se usa para: Lo mejor."
+      }
+    ]
+  },
+  {
+    "id": "xl-134",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Largo»?",
+        "answer": "Lejos",
+        "options": [
+          "Muy largo",
+          "Muy alto",
+          "Lejos",
+          "Muy profundo"
+        ],
+        "hint": "Se refiere a la distancia."
+      }
+    ]
+  },
+  {
+    "id": "xl-135",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Le amarraron el _____»",
+        "answer": "perro",
+        "hint": "La expresión se usa para: A alguien le deben dinero y no le pagan."
+      }
+    ]
+  },
+  {
+    "id": "xl-136",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Trapos de cocina»?",
+        "answer": "Limpiones",
+        "hint": "Empieza con «L» y tiene 9 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-137",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Llavín»?",
+        "answer": "Cerradura",
+        "options": [
+          "Llave pequeña",
+          "Cerradura",
+          "Candado",
+          "Picaporte"
+        ],
+        "hint": "Está en una puerta."
+      }
+    ]
+  },
+  {
+    "id": "xl-138",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Llevarse a alguien entre las _____»",
+        "answer": "patas",
+        "hint": "La expresión se usa para: Ligar."
+      }
+    ]
+  },
+  {
+    "id": "xl-139",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Llévela _____»",
+        "answer": "suave",
+        "hint": "La expresión se usa para: Tómelo con calma."
+      }
+    ]
+  },
+  {
+    "id": "xl-140",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Lonchera»?",
+        "answer": "Bolso para llevar comida",
+        "options": [
+          "Bolso para llevar comida",
+          "Recipiente para cocinar",
+          "Bolsa para compras",
+          "Caja para guardar pan"
+        ],
+        "hint": "Suele acompañarte al trabajo o la escuela."
+      }
+    ]
+  },
+  {
+    "id": "xl-141",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ma_ha»",
+        "answer": "Macha",
+        "hint": "En este contexto significa: Persona de cabello rubio."
+      }
+    ]
+  },
+  {
+    "id": "xl-142",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Mae»?",
+        "answer": "Forma coloquial de llamar a alguien",
+        "options": [
+          "Apodo para un familiar",
+          "Palabra para llamar a un desconocido mayor",
+          "Forma coloquial de llamar a alguien",
+          "Forma informal de hablarle a un niño"
+        ],
+        "hint": "Se usa muchísimo al conversar."
+      }
+    ]
+  },
+  {
+    "id": "xl-143",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Maicero»?",
+        "answer": "Término despectivo para alguien del campo",
+        "options": [
+          "Persona que cultiva maíz",
+          "Vendedor de productos agrícolas",
+          "Alguien que prefiere vivir en la ciudad",
+          "Término despectivo para alguien del campo"
+        ],
+        "hint": "Se refiere al origen rural de alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-144",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Maja_ero»",
+        "answer": "Majadero",
+        "hint": "En este contexto significa: Necio."
+      }
+    ]
+  },
+  {
+    "id": "xl-145",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Pisar»?",
+        "answer": "Majar",
+        "hint": "Empieza con «M» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-146",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Manazo»?",
+        "answer": "Tortazo",
+        "options": [
+          "Apretón de manos",
+          "Palmada amistosa",
+          "Tortazo",
+          "Golpe con el codo"
+        ],
+        "hint": "Pensá en un golpe."
+      }
+    ]
+  },
+  {
+    "id": "xl-147",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Manda _____»",
+        "answer": "huevo",
+        "hint": "La expresión se usa para: Expresión de incredulidad o reproche."
+      }
+    ]
+  },
+  {
+    "id": "xl-148",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Recado»?",
+        "answer": "Mandado",
+        "hint": "Empieza con «M» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-149",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Manejar»?",
+        "answer": "Conducir",
+        "options": [
+          "Manipular una máquina",
+          "Conducir",
+          "Llevar a alguien a un lugar",
+          "Controlar una situación"
+        ],
+        "hint": "Se usa al hablar de un vehículo."
+      }
+    ]
+  },
+  {
+    "id": "xl-150",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Manteca»?",
+        "answer": "Mamá",
+        "options": [
+          "Abuela",
+          "Suegra",
+          "Mamá",
+          "Tía"
+        ],
+        "hint": "Es una forma de llamar a alguien de la familia."
+      }
+    ]
+  },
+  {
+    "id": "xl-151",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Aficionado al equipo de fútbol La Liga Deportiva Alajuelense, más conocido como La Liga»?",
+        "answer": "Manudo",
+        "hint": "Empieza con «M» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-152",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «María»?",
+        "answer": "Taxímetro",
+        "options": [
+          "Taxímetro",
+          "Nombre de una taxista",
+          "Ruta de taxi",
+          "Tarifa mínima del taxi"
+        ],
+        "hint": "Está dentro de un taxi."
+      }
+    ]
+  },
+  {
+    "id": "xl-153",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Me ____»",
+        "answer": "pela",
+        "hint": "La expresión se usa para: No me importa."
+      }
+    ]
+  },
+  {
+    "id": "xl-154",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Me quedé como las _____»",
+        "answer": "vacas",
+        "hint": "La expresión se usa para: Me quedé sin nada."
+      }
+    ]
+  },
+  {
+    "id": "xl-155",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Me ______»",
+        "answer": "regala",
+        "hint": "La expresión se usa para: Me vende."
+      }
+    ]
+  },
+  {
+    "id": "xl-156",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Me voy _______»",
+        "answer": "jalando",
+        "hint": "La expresión se usa para: Estoy saliendo."
+      }
+    ]
+  },
+  {
+    "id": "xl-157",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Me voy _____»",
+        "answer": "yendo",
+        "hint": "La expresión se usa para: Estoy por irme."
+      }
+    ]
+  },
+  {
+    "id": "xl-158",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Mechudo»?",
+        "answer": "Persona de pelo rubio",
+        "options": [
+          "Persona de pelo largo",
+          "Persona de pelo enredado",
+          "Persona de pelo rubio",
+          "Persona con mucho pelo"
+        ],
+        "hint": "Describe el cabello."
+      }
+    ]
+  },
+  {
+    "id": "xl-159",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Megamol»?",
+        "answer": "Centro comercial",
+        "options": [
+          "Supermercado grande",
+          "Mercado al aire libre",
+          "Tienda de descuentos",
+          "Centro comercial"
+        ],
+        "hint": "Pensá en un lugar para hacer compras."
+      }
+    ]
+  },
+  {
+    "id": "xl-160",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Partido de fútbol entre amigos, pachanga»?",
+        "answer": "Mejenga",
+        "hint": "Empieza con «M» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-161",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Melcochón»?",
+        "answer": "Pan alargado y crujiente",
+        "options": [
+          "Pan dulce trenzado",
+          "Pan alargado y crujiente",
+          "Pan redondo y suave",
+          "Pan relleno de queso"
+        ],
+        "hint": "Pensá en una pieza de panadería."
+      }
+    ]
+  },
+  {
+    "id": "xl-162",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Met_che»",
+        "answer": "Metiche",
+        "hint": "En este contexto significa: chismoso."
+      }
+    ]
+  },
+  {
+    "id": "xl-163",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Momia»?",
+        "answer": "Mujer considerada fea",
+        "options": [
+          "Mujer muy mayor",
+          "Mujer que habla poco",
+          "Mujer que viste de oscuro",
+          "Mujer considerada fea"
+        ],
+        "hint": "Es un calificativo despectivo."
+      }
+    ]
+  },
+  {
+    "id": "xl-164",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Moncha»?",
+        "answer": "Comida o cena",
+        "options": [
+          "Comida o cena",
+          "Comida rápida",
+          "Antojo de madrugada",
+          "Almuerzo para llevar"
+        ],
+        "hint": "Pensá en sentarse a comer."
+      }
+    ]
+  },
+  {
+    "id": "xl-165",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Mor_do»",
+        "answer": "Morado",
+        "hint": "En este contexto significa: Aficionado al equipo de fútbol Deportivo Saprissa."
+      }
+    ]
+  },
+  {
+    "id": "xl-166",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Mucho rinrin y nada de _______»",
+        "answer": "helados",
+        "hint": "La expresión se usa para: mucho hablar pero nada de hacer."
+      }
+    ]
+  },
+  {
+    "id": "xl-167",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Música de _______»",
+        "answer": "plancha",
+        "hint": "La expresión se usa para: Canciones de despecho y amor."
+      }
+    ]
+  },
+  {
+    "id": "xl-168",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Nada que ___»",
+        "answer": "ver",
+        "hint": "La expresión se usa para: Ni de coña."
+      }
+    ]
+  },
+  {
+    "id": "xl-169",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Carro bonito»?",
+        "answer": "Nave",
+        "hint": "Empieza con «N» y tiene 4 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-170",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Ni que tuviera un culo de tres ______»",
+        "answer": "nalgas",
+        "hint": "La expresión se usa para: Alguien que se cree más de lo que es."
+      }
+    ]
+  },
+  {
+    "id": "xl-171",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Nica»?",
+        "answer": "Persona de Nicaragua",
+        "options": [
+          "Persona del norte de Costa Rica",
+          "Persona que vive en la frontera",
+          "Persona que nació en Nicoya",
+          "Persona de Nicaragua"
+        ],
+        "hint": "Se refiere a la nacionalidad."
+      }
+    ]
+  },
+  {
+    "id": "xl-172",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Orines, pises»?",
+        "answer": "Nines",
+        "hint": "Empieza con «N» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-173",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «No es guapo, es ___________»",
+        "answer": "guapatearlo",
+        "hint": "La expresión se usa para: Alguien es feo."
+      }
+    ]
+  },
+  {
+    "id": "xl-174",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «No hay de ____»",
+        "answer": "piña",
+        "hint": "La expresión se usa para: No hay de lo que buscas."
+      }
+    ]
+  },
+  {
+    "id": "xl-175",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Necesitar»?",
+        "answer": "Ocupar",
+        "hint": "Empieza con «O» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-176",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pajilla»?",
+        "answer": "Pajita para beber",
+        "options": [
+          "Pajita para beber",
+          "Palillo para revolver",
+          "Tubo para soplar burbujas",
+          "Varita para sostener un globo"
+        ],
+        "hint": "Se usa con una bebida."
+      }
+    ]
+  },
+  {
+    "id": "xl-177",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Palo e’ ____»",
+        "answer": "piso",
+        "hint": "La palabra que falta empieza con «P»."
+      }
+    ]
+  },
+  {
+    "id": "xl-178",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Pañales»?",
+        "answer": "Pampers",
+        "hint": "Empieza con «P» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-179",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Manitas»?",
+        "answer": "Pan con forma de mano",
+        "options": [
+          "Panecillo relleno de dulce",
+          "Pan pequeño para sándwich",
+          "Galleta con forma de mano",
+          "Pan con forma de mano"
+        ],
+        "hint": "Es un producto de panadería."
+      }
+    ]
+  },
+  {
+    "id": "xl-180",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Pand_reta»",
+        "answer": "Pandereta",
+        "hint": "En este contexto significa: Persona muy creyente."
+      }
+    ]
+  },
+  {
+    "id": "xl-181",
+    "status": "active",
+    "difficulty": 2,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Fruta tropical»?",
+        "answer": "Papaya",
+        "hint": "Empieza con «P» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-182",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Parqueo»?",
+        "answer": "Estacionamiento",
+        "options": [
+          "Parque público",
+          "Espacio para bicicletas",
+          "Estacionamiento",
+          "Entrada de un garaje"
+        ],
+        "hint": "Pensá en dónde dejás el carro."
+      }
+    ]
+  },
+  {
+    "id": "xl-183",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Pasearse en la olla de _____»",
+        "answer": "leche",
+        "hint": "La expresión se usa para: Arruinar una buena oportunidad."
+      }
+    ]
+  },
+  {
+    "id": "xl-184",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Muy romántico (demasiado), empalagoso»?",
+        "answer": "Pega",
+        "hint": "Empieza con «P» y tiene 4 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-185",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Pelar el ______»",
+        "answer": "diente",
+        "hint": "La expresión se usa para: Tratar de agradar a alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-186",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Pele el ___»",
+        "answer": "ojo",
+        "hint": "La expresión se usa para: Estar atento y poner atención a lo que ocurre alrededor."
+      }
+    ]
+  },
+  {
+    "id": "xl-187",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Peluquear»?",
+        "answer": "Ir al peluquero",
+        "options": [
+          "Cortarse el pelo en casa",
+          "Peinarse para una fiesta",
+          "Teñirse el cabello",
+          "Ir al peluquero"
+        ],
+        "hint": "Tiene que ver con arreglar el cabello."
+      }
+    ]
+  },
+  {
+    "id": "xl-188",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pepiado»?",
+        "answer": "Muy enamorado",
+        "options": [
+          "Muy enamorado",
+          "Muy ilusionado",
+          "Muy celoso",
+          "Muy coqueto"
+        ],
+        "hint": "Pensá en sentimientos románticos."
+      }
+    ]
+  },
+  {
+    "id": "xl-189",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Pic_azo»",
+        "answer": "Pichazo",
+        "hint": "En este contexto significa: Un golpe muy fuerte o algo que sea en exceso (vulgar)."
+      }
+    ]
+  },
+  {
+    "id": "xl-190",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Algo muy bueno»?",
+        "answer": "Pichudo",
+        "hint": "Empieza con «P» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-191",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pico»?",
+        "answer": "Beso breve",
+        "options": [
+          "Beso apasionado",
+          "Abrazo corto",
+          "Caricia en la mejilla",
+          "Beso breve"
+        ],
+        "hint": "Se trata de una muestra de cariño."
+      }
+    ]
+  },
+  {
+    "id": "xl-192",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Pin_he»",
+        "answer": "Pinche",
+        "hint": "En este contexto significa: Tacaño."
+      }
+    ]
+  },
+  {
+    "id": "xl-193",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Plato de arroz con frijoles»?",
+        "answer": "Pinto",
+        "hint": "Empieza con «P» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-194",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pistera»?",
+        "answer": "Motocicleta grande o de carreras",
+        "options": [
+          "Moto pequeña para mandados",
+          "Bicicleta de carreras",
+          "Motocicleta grande o de carreras",
+          "Carro deportivo"
+        ],
+        "hint": "Pensá en un vehículo de dos ruedas."
+      }
+    ]
+  },
+  {
+    "id": "xl-195",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Pl_ta»",
+        "answer": "Plata",
+        "hint": "En este contexto significa: Dinero."
+      }
+    ]
+  },
+  {
+    "id": "xl-196",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Mucho dinero»?",
+        "answer": "Platal",
+        "hint": "Empieza con «P» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-197",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Polaco»?",
+        "answer": "Vendedor de artículos a crédito que cobra cada semana",
+        "options": [
+          "Vendedor que ofrece mercancía importada",
+          "Vendedor de artículos a crédito que cobra cada semana",
+          "Prestamista que cobra cada mes",
+          "Cobrador de servicios públicos"
+        ],
+        "hint": "Pensá en una compra pagada por cuotas."
+      }
+    ]
+  },
+  {
+    "id": "xl-198",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Po_o»",
+        "answer": "Polo",
+        "hint": "En este contexto significa: Pueblerino (en sentido despectivo)."
+      }
+    ]
+  },
+  {
+    "id": "xl-199",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Ponerse el pijama de ______»",
+        "answer": "madera",
+        "hint": "La expresión se usa para: Morir."
+      }
+    ]
+  },
+  {
+    "id": "xl-200",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Por _____»",
+        "answer": "dicha",
+        "hint": "La expresión se usa para: Frase que se utiliza al alegrarse porque algo salió bien."
+      }
+    ]
+  },
+  {
+    "id": "xl-201",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Por la víspera se saca el ___»",
+        "answer": "día",
+        "hint": "La expresión se usa para: Sacar conclusiones."
+      }
+    ]
+  },
+  {
+    "id": "xl-202",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Prenderse un ______»",
+        "answer": "blanco",
+        "hint": "La expresión se usa para: Encenderse un cigarro."
+      }
+    ]
+  },
+  {
+    "id": "xl-203",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Presa»?",
+        "answer": "Atasco de tránsito",
+        "options": [
+          "Multa de tránsito",
+          "Fila para entrar a un lugar",
+          "Vehículo detenido en la calle",
+          "Atasco de tránsito"
+        ],
+        "hint": "Pensá en la hora pico."
+      }
+    ]
+  },
+  {
+    "id": "xl-204",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Probar _____»",
+        "answer": "tabla",
+        "hint": "La expresión se usa para: Hacer teatro."
+      }
+    ]
+  },
+  {
+    "id": "xl-205",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Tienda de residencial o barrio que vende de todo»?",
+        "answer": "Pulpería",
+        "hint": "Empieza con «P» y tiene 8 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-206",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pulsear»?",
+        "answer": "Insistir",
+        "options": [
+          "Negociar",
+          "Esperar con paciencia",
+          "Insistir",
+          "Esforzarse sin pedir ayuda"
+        ],
+        "hint": "Pensá en no rendirte fácilmente."
+      }
+    ]
+  },
+  {
+    "id": "xl-207",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Pura ____»",
+        "answer": "vida",
+        "hint": "La palabra que falta empieza con «V»."
+      }
+    ]
+  },
+  {
+    "id": "xl-208",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pura vida (bienestar)»?",
+        "answer": "Expresar que uno está bien o feliz",
+        "options": [
+          "Expresar que uno está bien o feliz",
+          "Saludar al llegar",
+          "Agradecer un favor",
+          "Despedirse de un amigo"
+        ],
+        "hint": "En esta pregunta se habla del estado de ánimo."
+      }
+    ]
+  },
+  {
+    "id": "xl-209",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pura vida (filosofía)»?",
+        "answer": "Vivir con optimismo y tranquilidad",
+        "options": [
+          "Evitar cualquier problema",
+          "Vivir con optimismo y tranquilidad",
+          "Buscar diversión todo el tiempo",
+          "Disfrutar solo de los días libres"
+        ],
+        "hint": "Pensá en una manera de ver la vida."
+      }
+    ]
+  },
+  {
+    "id": "xl-210",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pura vida (gratitud)»?",
+        "answer": "Expresar gratitud",
+        "options": [
+          "Saludar con entusiasmo",
+          "Mostrar sorpresa",
+          "Expresar gratitud",
+          "Desear buena suerte"
+        ],
+        "hint": "En esta pregunta se agradece algo."
+      }
+    ]
+  },
+  {
+    "id": "xl-211",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Pura vida (saludo)»?",
+        "answer": "Saludar o despedirse de manera amistosa",
+        "options": [
+          "Agradecer un favor",
+          "Decir que todo está bien",
+          "Desear un buen viaje",
+          "Saludar o despedirse de manera amistosa"
+        ],
+        "hint": "En esta pregunta se usa al encontrarse o irse."
+      }
+    ]
+  },
+  {
+    "id": "xl-212",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Qué ______»",
+        "answer": "bañazo",
+        "hint": "La expresión se usa para: Qué vergüenza."
+      }
+    ]
+  },
+  {
+    "id": "xl-213",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ban_zo»",
+        "answer": "Banazo",
+        "hint": "En este contexto significa: persona que da verguenza."
+      }
+    ]
+  },
+  {
+    "id": "xl-214",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Qué cansado con ___»",
+        "answer": "vos",
+        "hint": "La expresión se usa para: Qué pesado eres."
+      }
+    ]
+  },
+  {
+    "id": "xl-215",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Qué filo me ______»",
+        "answer": "manejo",
+        "hint": "La expresión se usa para: Qué hambre tengo."
+      }
+    ]
+  },
+  {
+    "id": "xl-216",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Qué _____»",
+        "answer": "rajao",
+        "hint": "La expresión se usa para: Expresión de asombro."
+      }
+    ]
+  },
+  {
+    "id": "xl-217",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Qué _____»",
+        "answer": "tarro",
+        "hint": "La expresión se usa para: Qué mala cara tienes."
+      }
+    ]
+  },
+  {
+    "id": "xl-218",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Queque»?",
+        "answer": "Pastel",
+        "options": [
+          "Pan dulce",
+          "Queque seco",
+          "Pastel",
+          "Tarta salada"
+        ],
+        "hint": "Pensá en algo que se sirve en una celebración."
+      }
+    ]
+  },
+  {
+    "id": "xl-219",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Quien quita un _____»",
+        "answer": "quite",
+        "hint": "La expresión se usa para: Puede que suceda algo favorable."
+      }
+    ]
+  },
+  {
+    "id": "xl-220",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Rajado»?",
+        "answer": "Algo increíble o impresionante",
+        "options": [
+          "Algo increíble o impresionante",
+          "Algo exagerado o inventado",
+          "Algo muy divertido",
+          "Algo que cuesta mucho dinero"
+        ],
+        "hint": "Se dice con admiración."
+      }
+    ]
+  },
+  {
+    "id": "xl-221",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Rajón»?",
+        "answer": "Persona exagerada",
+        "options": [
+          "Persona que presume mucho",
+          "Persona exagerada",
+          "Persona que miente para impresionar",
+          "Persona muy expresiva"
+        ],
+        "hint": "Se refiere a cómo cuenta las cosas alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-222",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ran_har»",
+        "answer": "Ranchar",
+        "hint": "En este contexto significa: Vomitar."
+      }
+    ]
+  },
+  {
+    "id": "xl-223",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Adelantar con el coche»?",
+        "answer": "Rayar",
+        "hint": "Empieza con «R» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-224",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Rojo»?",
+        "answer": "Billete de mil colones",
+        "options": [
+          "Billete de mil colones",
+          "Billete de diez mil colones",
+          "Moneda de quinientos colones",
+          "Billete de dos mil colones"
+        ],
+        "hint": "Pensá en un monto de dinero."
+      }
+    ]
+  },
+  {
+    "id": "xl-225",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ru_ba»",
+        "answer": "Rumba",
+        "hint": "En este contexto significa: Fiesta."
+      }
+    ]
+  },
+  {
+    "id": "xl-226",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Abrigo»?",
+        "answer": "Saco",
+        "hint": "Empieza con «S» y tiene 4 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-227",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Safis»?",
+        "answer": "Error al decir o hacer algo",
+        "options": [
+          "Broma hecha sin querer",
+          "Comentario fuera de lugar",
+          "Equivocación al escribir",
+          "Error al decir o hacer algo"
+        ],
+        "hint": "Suele ocurrir por accidente."
+      }
+    ]
+  },
+  {
+    "id": "xl-228",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Salv_que»",
+        "answer": "Salveque",
+        "hint": "En este contexto significa: Mochila."
+      }
+    ]
+  },
+  {
+    "id": "xl-229",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Samuelear»?",
+        "answer": "Mirar con morbo",
+        "options": [
+          "Mirar con curiosidad",
+          "Mirar con morbo",
+          "Espiar a escondidas",
+          "Mirar fijamente"
+        ],
+        "hint": "Se trata de una forma de observar."
+      }
+    ]
+  },
+  {
+    "id": "xl-230",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Sapa»?",
+        "answer": "Persona que habla más de la cuenta",
+        "options": [
+          "Persona muy curiosa",
+          "Persona que hace preguntas incómodas",
+          "Persona que habla más de la cuenta",
+          "Persona que critica a todos"
+        ],
+        "hint": "Pensá en alguien que cuenta lo que no debería."
+      }
+    ]
+  },
+  {
+    "id": "xl-231",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Se puso color de _______»",
+        "answer": "hormiga",
+        "hint": "La expresión se usa para: La situación se complicó."
+      }
+    ]
+  },
+  {
+    "id": "xl-232",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Sol de ____»",
+        "answer": "agua",
+        "hint": "La expresión se usa para: Sol que aparece mientras llueve."
+      }
+    ]
+  },
+  {
+    "id": "xl-233",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Sólo _____»",
+        "answer": "bueno",
+        "hint": "La palabra que falta empieza con «B»."
+      }
+    ]
+  },
+  {
+    "id": "xl-234",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Su cara me _____»",
+        "answer": "suena",
+        "hint": "La expresión se usa para: Creo haberlo visto antes."
+      }
+    ]
+  },
+  {
+    "id": "xl-235",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Espere o vaya con calma»?",
+        "answer": "Suave",
+        "hint": "Empieza con «S» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-236",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Suave un _____»",
+        "answer": "toque",
+        "hint": "La expresión se usa para: Espere un momento."
+      }
+    ]
+  },
+  {
+    "id": "xl-237",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ta_o»",
+        "answer": "Tabo",
+        "hint": "En este contexto significa: Cárcel."
+      }
+    ]
+  },
+  {
+    "id": "xl-238",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Alcohólico, persona que bebe mucho alcohol»?",
+        "answer": "Tapis",
+        "hint": "Empieza con «T» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-239",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Taqueado»?",
+        "answer": "Atascado",
+        "options": [
+          "Muy apretado",
+          "Lleno hasta el borde",
+          "Bloqueado por una fila",
+          "Atascado"
+        ],
+        "hint": "Describe algo que no avanza."
+      }
+    ]
+  },
+  {
+    "id": "xl-240",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Ta_a»",
+        "answer": "Tata",
+        "hint": "En este contexto significa: Papá, padre. Se usa para referirse al progenitor masculino de manera cariñosa o informal."
+      }
+    ]
+  },
+  {
+    "id": "xl-241",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Teja (persona)»?",
+        "answer": "Persona amable y simpática",
+        "options": [
+          "Persona muy servicial",
+          "Persona amable y simpática",
+          "Persona divertida",
+          "Persona generosa"
+        ],
+        "hint": "Es un elogio para alguien."
+      }
+    ]
+  },
+  {
+    "id": "xl-242",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Tener la jareta _______»",
+        "answer": "abierta",
+        "hint": "La expresión se usa para: Tener el cierre del pantalon abierto."
+      }
+    ]
+  },
+  {
+    "id": "xl-243",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Tenga ___»",
+        "answer": "paz",
+        "hint": "La expresión se usa para: Cálmate."
+      }
+    ]
+  },
+  {
+    "id": "xl-244",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Tierrosa»?",
+        "answer": "Mujer de pocos modales",
+        "options": [
+          "Mujer de pocos modales",
+          "Mujer muy desordenada",
+          "Mujer que habla muy fuerte",
+          "Mujer que viste con ropa llamativa"
+        ],
+        "hint": "Es un juicio sobre la conducta."
+      }
+    ]
+  },
+  {
+    "id": "xl-245",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Tiliche»?",
+        "answer": "Trasto",
+        "options": [
+          "Herramienta pequeña",
+          "Trasto",
+          "Adorno viejo",
+          "Objeto inútil"
+        ],
+        "hint": "Pensá en un objeto que estorba."
+      }
+    ]
+  },
+  {
+    "id": "xl-246",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Tiqu_cia»",
+        "answer": "Tiquicia",
+        "hint": "En este contexto significa: Forma coloquial de llamar a Costa Rica."
+      }
+    ]
+  },
+  {
+    "id": "xl-247",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Tomar _____»",
+        "answer": "guaro",
+        "hint": "La expresión se usa para: Beber alcohol."
+      }
+    ]
+  },
+  {
+    "id": "xl-248",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Tome pal _____»",
+        "answer": "pinto",
+        "hint": "La expresión se usa para: Expresión al entregar o recibir algo de forma contundente."
+      }
+    ]
+  },
+  {
+    "id": "xl-249",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «To_ar»",
+        "answer": "Topar",
+        "hint": "En este contexto significa: Encontrarse con alguien o algo."
+      }
+    ]
+  },
+  {
+    "id": "xl-250",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Momento»?",
+        "answer": "Toque",
+        "hint": "Empieza con «T» y tiene 5 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-251",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Tuanis»?",
+        "answer": "Algo que gusta o parece bueno",
+        "options": [
+          "Algo que causa sorpresa",
+          "Algo que cuesta mucho",
+          "Algo que da vergüenza",
+          "Algo que gusta o parece bueno"
+        ],
+        "hint": "Es una valoración positiva."
+      }
+    ],
+    "baseId": "tuanis"
+  },
+  {
+    "id": "xl-252",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Tu_án»",
+        "answer": "Tucán",
+        "hint": "En este contexto significa: Forma coloquial de denominar al billete de 5000 colones."
+      }
+    ]
+  },
+  {
+    "id": "xl-253",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Moneda de 500 colones»?",
+        "answer": "Morada",
+        "hint": "Empieza con «M» y tiene 6 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-254",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Un ____»",
+        "answer": "Rojo",
+        "hint": "La expresión se usa para: Expresión utilizada para referirse al billete de mil colones del país."
+      }
+    ]
+  },
+  {
+    "id": "xl-255",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Un _____»",
+        "answer": "tucán",
+        "hint": "La expresión se usa para: Billete de cinco mil colones."
+      }
+    ]
+  },
+  {
+    "id": "xl-256",
+    "status": "active",
+    "difficulty": 4,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Una ______»",
+        "answer": "águila",
+        "hint": "La palabra que falta empieza con «Á»."
+      }
+    ]
+  },
+  {
+    "id": "xl-257",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Una ____»",
+        "answer": "teja",
+        "hint": "La expresión se usa para: es la jerga de 100 colones (la moneda oficial)."
+      }
+    ]
+  },
+  {
+    "id": "xl-258",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Vac_lón»",
+        "answer": "Vacilón",
+        "hint": "En este contexto significa: Gracioso, divertido."
+      }
+    ]
+  },
+  {
+    "id": "xl-259",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Forma vulgar de llamar a algo»?",
+        "answer": "Vara",
+        "hint": "Empieza con «V» y tiene 4 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-260",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Vayan ________»",
+        "answer": "viniendo",
+        "hint": "La expresión se usa para: Empiecen a acercarse."
+      }
+    ]
+  },
+  {
+    "id": "xl-261",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Vi_ja»",
+        "answer": "Vieja",
+        "hint": "En este contexto significa: Forma despectiva de llamar a una mujer."
+      }
+    ]
+  },
+  {
+    "id": "xl-262",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Vieras ___»",
+        "answer": "qué",
+        "hint": "La expresión se usa para: Coletilla habitual para introducir una historia."
+      }
+    ]
+  },
+  {
+    "id": "xl-263",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Vinear»?",
+        "answer": "Curiosear o husmear",
+        "options": [
+          "Visitar sin avisar",
+          "Mirar de reojo",
+          "Preguntar por compromiso",
+          "Curiosear o husmear"
+        ],
+        "hint": "Pensá en averiguar asuntos ajenos."
+      }
+    ]
+  },
+  {
+    "id": "xl-264",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Vue_tas»",
+        "answer": "Vueltas",
+        "hint": "En este contexto significa: Diligencias."
+      }
+    ]
+  },
+  {
+    "id": "xl-265",
+    "status": "active",
+    "difficulty": 5,
+    "mode": "phrase",
+    "variants": [
+      {
+        "prompt": "Completá la expresión: «Vuelto _________»",
+        "answer": "cremoleta",
+        "hint": "La expresión se usa para: Enredado."
+      }
+    ]
+  },
+  {
+    "id": "xl-266",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Yodo»?",
+        "answer": "Café",
+        "options": [
+          "Chocolate caliente",
+          "Té negro",
+          "Café",
+          "Bebida de avena"
+        ],
+        "hint": "Pensá en una bebida caliente."
+      }
+    ]
+  },
+  {
+    "id": "xl-267",
+    "status": "active",
+    "difficulty": 1,
+    "mode": "word",
+    "variants": [
+      {
+        "prompt": "Completá la palabra: «Zac_te»",
+        "answer": "Zacate",
+        "hint": "En este contexto significa: Césped."
+      }
+    ]
+  },
+  {
+    "id": "xl-268",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "write",
+    "variants": [
+      {
+        "prompt": "¿Qué palabra tica significa «Perro de origen desconocido, chucho»?",
+        "answer": "Zaguate",
+        "hint": "Empieza con «Z» y tiene 7 letras."
+      }
+    ]
+  },
+  {
+    "id": "xl-269",
+    "status": "active",
+    "difficulty": 3,
+    "mode": "choice",
+    "variants": [
+      {
+        "prompt": "¿Qué significa «Zarpe»?",
+        "answer": "Último trago de una bebida",
+        "options": [
+          "Primer sorbo de una bebida",
+          "Último trago de una bebida",
+          "Trago servido para brindar",
+          "Pequeño resto de una botella"
+        ],
+        "hint": "Pensá en el final del vaso."
+      }
+    ]
+  }
+]

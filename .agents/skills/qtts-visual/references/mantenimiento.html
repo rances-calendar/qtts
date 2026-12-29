@@ -1,0 +1,674 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QTTs — Mantenimiento (Lista y Tablero)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#CE1126',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#8F0A19',
+        'on-primary-container': '#FFE5E8',
+        'secondary': '#16439E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#0B307A',
+        'on-secondary-container': '#DCE6FF',
+        'accent': '#F5A623',
+        'on-accent': '#1A1100',
+        'surface': '#00215E',
+        'surface-container-low': '#072B73',
+        'surface-container': '#0E378A',
+        'surface-container-high': '#16439E',
+        'surface-container-highest': '#1F51B5',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#C7D6FA',
+        'outline': '#4973CC',
+        'outline-variant': '#264B99',
+        'input-surface': '#FFFFFF',
+        'on-input-surface': '#0F172A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'button-press': '100ms',
+        'card-enter': '220ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'card-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Capriola&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] bg-surface text-on-surface flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Studio Header -->
+    <header class="w-full bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="#inicio" class="inline-flex items-center gap-gutter-sm font-headline text-headline-lg text-on-surface underline decoration-accent underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+            <span data-design-text-token="headline-lg">QTTs</span>
+          </a>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-gutter-sm">
+              <h1 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Mantenimiento de preguntas</h1>
+              <!-- COMPONENT: badge-numeric -->
+              <span id="total-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-mono-md tabular-nums">
+                <span id="total-count-text" data-design-text-token="mono-md">8 fichas</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Editor local. Los borradores no aparecen en el juego.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <label class="relative flex items-center">
+            <span class="sr-only">Clave de editor</span>
+            <span class="material-symbols-outlined absolute left-gutter-md text-on-input-surface opacity-70" aria-hidden="true">key</span>
+            <input id="editor-key" type="password" value="••••••••" autocomplete="current-password" aria-label="Clave de editor" class="w-40 rounded-md bg-input-surface text-on-input-surface border border-outline pl-11 pr-gutter-md py-gutter-sm font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">
+          </label>
+
+          <!-- COMPONENT: button-secondary -->
+          <button id="catalog-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-secondary text-on-secondary border border-outline border-b-4 border-b-secondary-container font-label text-label-lg transition-transform duration-button-press ease-button-press active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_open</span>
+            <span data-design-text-token="label-lg">Abrir catálogo</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="save-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-primary text-on-primary border-b-4 border-primary-container font-label text-label-lg transition-transform duration-button-press ease-button-press active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+            <span data-design-text-token="label-lg">Guardar cambios</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Toolbar: Search, Status Filter, View Switcher (Lista / Tablero), Nueva ficha -->
+    <section class="w-full max-w-7xl mx-auto px-gutter-lg pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div id="save-toast" hidden class="rounded-md bg-success text-on-success px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cambios guardados en el catálogo local</span>
+        </div>
+        <button id="close-toast-btn" type="button" aria-label="Cerrar aviso" class="inline-flex items-center justify-center rounded-full p-gutter-xs hover:bg-surface-container-highest">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm flex-1 min-w-64">
+          <label class="relative flex-1 min-w-56 flex items-center">
+            <span class="sr-only">Buscar preguntas</span>
+            <span class="material-symbols-outlined absolute left-gutter-md text-on-input-surface opacity-70" aria-hidden="true">search</span>
+            <input id="search-input" type="search" placeholder="Buscar por ID, enunciado o variante..." class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline pl-11 pr-gutter-md py-gutter-sm font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">
+          </label>
+
+          <div class="inline-flex items-center rounded-md bg-surface-container-low border border-outline-variant p-gutter-xs gap-gutter-xs" role="group" aria-label="Filtrar por estado">
+            <button type="button" data-filter-status="all" class="filter-status-btn px-gutter-md py-gutter-xs rounded-sm bg-surface-container-highest text-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Todas</span>
+            </button>
+            <button type="button" data-filter-status="active" class="filter-status-btn px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm">
+              <span data-design-text-token="label-sm">Activas</span>
+            </button>
+            <button type="button" data-filter-status="draft" class="filter-status-btn px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm">
+              <span data-design-text-token="label-sm">Borradores</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- View Switcher: Lista vs Tablero -->
+          <div class="inline-flex items-center rounded-md bg-surface-container-low border border-outline-variant p-gutter-xs gap-gutter-xs" role="tablist" aria-label="Vista del catálogo">
+            <button id="view-list-btn" type="button" role="tab" aria-selected="true" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">view_list</span>
+              <span data-design-text-token="label-sm">Lista</span>
+            </button>
+            <button id="view-board-btn" type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">view_kanban</span>
+              <span data-design-text-token="label-sm">Tablero</span>
+            </button>
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button id="new-card-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-primary text-on-primary border-b-4 border-primary-container font-label text-label-lg transition-transform duration-button-press ease-button-press active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Nueva ficha</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Workspace: List View & Board View -->
+    <main class="flex-1 w-full max-w-7xl mx-auto px-gutter-lg pb-gutter-xl">
+      <!-- Vista Lista (agrupada por nivel) -->
+      <section id="list-view" class="flex flex-col gap-gutter-lg" aria-label="Vista en lista agrupada por nivel"></section>
+
+      <!-- Vista Tablero (columnas por nivel con drag & drop y edición en card) -->
+      <section id="board-view" hidden class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-start" aria-label="Vista en tablero por nivel"></section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var questions = [
+        {
+          id: 'q1',
+          level: 1,
+          status: 'active',
+          mode: 'Completar palabra',
+          expanded: true,
+          variants: [
+            { prompt: 'Completá: p_ra vida', answer: 'pura', hint: 'Saludo y filosofía tica por excelencia.' },
+            { prompt: 'Completá: ¡Qué t_anis!', answer: 'tuanis', hint: 'Expresión para algo muy bueno.' }
+          ]
+        },
+        {
+          id: 'q2',
+          level: 1,
+          status: 'active',
+          mode: 'Completar frase',
+          expanded: false,
+          variants: [
+            { prompt: '¡Qué ____!', answer: 'chiva', hint: 'Algo genial o muy bonito.' }
+          ]
+        },
+        {
+          id: 'q3',
+          level: 2,
+          status: 'active',
+          mode: 'Completar palabra',
+          expanded: false,
+          variants: [
+            { prompt: 'Completá: m_e, ¿todo bien?', answer: 'mae', hint: 'Forma coloquial de llamar a un amigo.' },
+            { prompt: 'Completá: ¿Cómo te v_?', answer: 'va', hint: 'Saludo cotidiano.' }
+          ]
+        },
+        {
+          id: 'q4',
+          level: 2,
+          status: 'draft',
+          mode: 'Completar frase',
+          expanded: false,
+          variants: [
+            { prompt: 'Voy a echarme un ____', answer: 'cafecito', hint: 'Tradición de la tarde en Costa Rica.' }
+          ]
+        },
+        {
+          id: 'q5',
+          level: 3,
+          status: 'active',
+          mode: 'Completar palabra',
+          expanded: false,
+          variants: [
+            { prompt: 'Completá: qué p_lo de agua', answer: 'palo', hint: 'Aguacero fuerte.' }
+          ]
+        },
+        {
+          id: 'q6',
+          level: 3,
+          status: 'active',
+          mode: 'Completar frase',
+          expanded: false,
+          variants: [
+            { prompt: 'No se haga el ____', answer: 'ruso', hint: 'Hacerse el desentendido.' }
+          ]
+        },
+        {
+          id: 'q7',
+          level: 4,
+          status: 'active',
+          mode: 'Completar palabra',
+          expanded: false,
+          variants: [
+            { prompt: 'Completá: andar en todas / ser un c_rga', answer: 'carga', hint: 'Alguien muy bueno en lo que hace.' }
+          ]
+        },
+        {
+          id: 'q8',
+          level: 4,
+          status: 'draft',
+          mode: 'Completar frase',
+          expanded: false,
+          variants: [
+            { prompt: 'Más perdido que el ____ en San José', answer: 'chiquito', hint: 'Dicho popular cuando alguien no se ubica.' }
+          ]
+        }
+      ];
+
+      var state = {
+        view: 'list',
+        filterStatus: 'all',
+        search: '',
+        collapsedLevels: {},
+        draggedId: null
+      };
+
+      var levelNames = {
+        1: 'Nivel 1 · Básico',
+        2: 'Nivel 2 · Intermedio',
+        3: 'Nivel 3 · Avanzado',
+        4: 'Nivel 4 · Experto Tico'
+      };
+
+      var listViewEl = document.getElementById('list-view');
+      var boardViewEl = document.getElementById('board-view');
+      var viewListBtn = document.getElementById('view-list-btn');
+      var viewBoardBtn = document.getElementById('view-board-btn');
+      var searchInput = document.getElementById('search-input');
+      var totalCountText = document.getElementById('total-count-text');
+      var newCardBtn = document.getElementById('new-card-btn');
+      var saveBtn = document.getElementById('save-btn');
+      var saveToast = document.getElementById('save-toast');
+      var closeToastBtn = document.getElementById('close-toast-btn');
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function getFilteredQuestions() {
+        var q = state.search.trim().toLowerCase();
+        return questions.filter(function (item) {
+          if (state.filterStatus !== 'all' && item.status !== state.filterStatus) return false;
+          if (!q) return true;
+          if (item.id.toLowerCase().indexOf(q) !== -1) return true;
+          if (item.mode.toLowerCase().indexOf(q) !== -1) return true;
+          return item.variants.some(function (v) {
+            return v.prompt.toLowerCase().indexOf(q) !== -1 || v.answer.toLowerCase().indexOf(q) !== -1;
+          });
+        });
+      }
+
+      function renderCardBody(item, compact) {
+        var statusBadge = item.status === 'active'
+          ? '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success text-on-success font-label text-label-sm"><span data-design-text-token="label-sm">Activa</span></span>'
+          : '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-sm"><span data-design-text-token="label-sm">Borrador</span></span>';
+
+        var firstPrompt = item.variants[0] ? item.variants[0].prompt : 'Sin enunciado';
+        var variantCount = item.variants.length + (item.variants.length === 1 ? ' variante' : ' variantes');
+
+        var levelOptions = [1, 2, 3, 4].map(function (lvl) {
+          return '<option value="' + lvl + '"' + (item.level === lvl ? ' selected' : '') + '>Nivel ' + lvl + '</option>';
+        }).join('');
+
+        var expandedHtml = '';
+        if (item.expanded) {
+          var variantsHtml = item.variants.map(function (v, idx) {
+            return (
+              '<div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">' +
+                '<div class="flex items-center justify-between gap-gutter-sm">' +
+                  '<span class="font-label text-label-sm text-accent">Variante ' + (idx + 1) + '</span>' +
+                  (item.variants.length > 1
+                    ? '<button type="button" data-action="remove-variant" data-id="' + escapeHtml(item.id) + '" data-vidx="' + idx + '" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Quitar</span></button>'
+                    : '') +
+                '</div>' +
+                '<div class="grid grid-cols-1 ' + (compact ? '' : 'md:grid-cols-3') + ' gap-gutter-sm">' +
+                  '<label class="flex flex-col gap-gutter-xs ' + (compact ? '' : 'md:col-span-2') + '">' +
+                    '<span class="font-label text-label-sm text-on-surface-variant">Enunciado</span>' +
+                    '<input type="text" data-action="edit-variant" data-field="prompt" data-id="' + escapeHtml(item.id) + '" data-vidx="' + idx + '" value="' + escapeHtml(v.prompt) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline px-gutter-md py-gutter-xs font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                  '</label>' +
+                  '<label class="flex flex-col gap-gutter-xs">' +
+                    '<span class="font-label text-label-sm text-on-surface-variant">Respuesta</span>' +
+                    '<input type="text" data-action="edit-variant" data-field="answer" data-id="' + escapeHtml(item.id) + '" data-vidx="' + idx + '" value="' + escapeHtml(v.answer) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline px-gutter-md py-gutter-xs font-mono text-mono-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                  '</label>' +
+                '</div>' +
+                '<label class="flex flex-col gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm text-on-surface-variant">Pista opcional</span>' +
+                  '<input type="text" data-action="edit-variant" data-field="hint" data-id="' + escapeHtml(item.id) + '" data-vidx="' + idx + '" value="' + escapeHtml(v.hint) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline px-gutter-md py-gutter-xs font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                '</label>' +
+              '</div>'
+            );
+          }).join('');
+
+          expandedHtml =
+            '<div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">' +
+              '<div class="grid grid-cols-1 ' + (compact ? '' : 'sm:grid-cols-3') + ' gap-gutter-sm">' +
+                '<label class="flex flex-col gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm text-on-surface-variant">ID</span>' +
+                  '<input type="text" data-action="edit-meta" data-field="id" data-id="' + escapeHtml(item.id) + '" value="' + escapeHtml(item.id) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline px-gutter-md py-gutter-xs font-mono text-mono-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                '</label>' +
+                '<label class="flex flex-col gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm text-on-surface-variant">Estado</span>' +
+                  '<select data-action="edit-meta" data-field="status" data-id="' + escapeHtml(item.id) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline pl-gutter-md pr-8 py-gutter-xs font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                    '<option value="active"' + (item.status === 'active' ? ' selected' : '') + '>Activa</option>' +
+                    '<option value="draft"' + (item.status === 'draft' ? ' selected' : '') + '>Borrador</option>' +
+                  '</select>' +
+                '</label>' +
+                '<label class="flex flex-col gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm text-on-surface-variant">Modo</span>' +
+                  '<select data-action="edit-meta" data-field="mode" data-id="' + escapeHtml(item.id) + '" class="w-full rounded-md bg-input-surface text-on-input-surface border border-outline pl-gutter-md pr-8 py-gutter-xs font-body text-body-md focus:outline-none focus:ring-2 focus:ring-accent">' +
+                    '<option value="Completar palabra"' + (item.mode === 'Completar palabra' ? ' selected' : '') + '>Completar palabra</option>' +
+                    '<option value="Completar frase"' + (item.mode === 'Completar frase' ? ' selected' : '') + '>Completar frase</option>' +
+                  '</select>' +
+                '</label>' +
+              '</div>' +
+              '<div class="flex flex-col gap-gutter-sm">' +
+                '<div class="flex items-center justify-between gap-gutter-sm">' +
+                  '<span class="font-title text-title-md text-on-surface">Modalidad de variantes</span>' +
+                  '<button type="button" data-action="add-variant" data-id="' + escapeHtml(item.id) + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-secondary text-on-secondary border border-outline font-label text-label-sm hover:bg-surface-container-highest">' +
+                    '<span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>' +
+                    '<span>Agregar variante</span>' +
+                  '</button>' +
+                '</div>' +
+                variantsHtml +
+              '</div>' +
+            '</div>';
+        }
+
+        return (
+          '<div class="flex flex-wrap items-center justify-between gap-gutter-sm">' +
+            '<div class="flex flex-wrap items-center gap-gutter-sm min-w-0 flex-1">' +
+              (compact ? '<span class="material-symbols-outlined text-on-surface-variant cursor-grab" aria-hidden="true">drag_indicator</span>' : '') +
+              '<span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-mono text-mono-md text-on-surface tabular-nums">' + escapeHtml(item.id) + '</span>' +
+              statusBadge +
+              '<span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface-variant">' + escapeHtml(item.mode) + '</span>' +
+              '<span class="font-body text-body-md text-on-surface truncate">' + escapeHtml(firstPrompt) + '</span>' +
+            '</div>' +
+            '<div class="flex flex-wrap items-center gap-gutter-sm">' +
+              '<span class="font-label text-label-sm text-on-surface-variant tabular-nums">' + escapeHtml(variantCount) + '</span>' +
+              '<label class="inline-flex items-center gap-gutter-xs">' +
+                '<span class="sr-only">Mover a nivel</span>' +
+                '<select aria-label="Mover pregunta a nivel" data-action="move-level" data-id="' + escapeHtml(item.id) + '" class="rounded-md bg-surface-container-high text-on-surface border border-outline pl-gutter-sm pr-8 py-gutter-xs font-label text-label-sm focus:outline-none focus:ring-2 focus:ring-accent">' +
+                  levelOptions +
+                '</select>' +
+              '</label>' +
+              '<button type="button" data-action="toggle-expand" data-id="' + escapeHtml(item.id) + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-surface-container-high hover:bg-surface-container-highest border border-outline-variant font-label text-label-sm text-on-surface">' +
+                '<span class="material-symbols-outlined text-body-md" aria-hidden="true">' + (item.expanded ? 'expand_less' : 'edit') + '</span>' +
+                '<span>' + (item.expanded ? 'Cerrar' : 'Editar') + '</span>' +
+              '</button>' +
+            '</div>' +
+          '</div>' +
+          expandedHtml
+        );
+      }
+
+      function render() {
+        var filtered = getFilteredQuestions();
+        if (totalCountText) {
+          totalCountText.textContent = filtered.length + (filtered.length === 1 ? ' ficha' : ' fichas');
+        }
+
+        // Render List View
+        if (listViewEl) {
+          var listHtml = [1, 2, 3, 4].map(function (lvl) {
+            var items = filtered.filter(function (q) { return q.level === lvl; });
+            var isCollapsed = !!state.collapsedLevels[lvl];
+            var cardsHtml = items.length === 0
+              ? '<div class="rounded-md border border-dashed border-outline-variant p-gutter-md text-center font-body text-body-md text-on-surface-variant">No hay preguntas en este nivel con el filtro actual.</div>'
+              : items.map(function (item) {
+                  return (
+                    '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">' +
+                      renderCardBody(item, false) +
+                    '</article>'
+                  );
+                }).join('');
+
+            return (
+              '<section class="flex flex-col gap-gutter-sm">' +
+                '<button type="button" data-action="toggle-level" data-level="' + lvl + '" class="w-full flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-surface-container-low border border-outline-variant hover:bg-surface-container">' +
+                  '<div class="flex items-center gap-gutter-sm">' +
+                    '<span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">' + (isCollapsed ? 'chevron_right' : 'expand_more') + '</span>' +
+                    '<h2 class="font-headline text-headline-md text-on-surface">' + escapeHtml(levelNames[lvl]) + '</h2>' +
+                  '</div>' +
+                  '<span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-highest text-on-surface font-mono text-mono-md tabular-nums">' + items.length + '</span>' +
+                '</button>' +
+                (isCollapsed ? '' : '<div class="flex flex-col gap-gutter-sm pl-gutter-sm">' + cardsHtml + '</div>') +
+              '</section>'
+            );
+          }).join('');
+          listViewEl.innerHTML = listHtml;
+        }
+
+        // Render Board View (Kanban)
+        if (boardViewEl) {
+          var boardHtml = [1, 2, 3, 4].map(function (lvl) {
+            var items = filtered.filter(function (q) { return q.level === lvl; });
+            var cardsHtml = items.length === 0
+              ? '<div class="rounded-md border border-dashed border-outline-variant p-gutter-md text-center font-body text-body-md text-on-surface-variant">Arrastrá una ficha aquí</div>'
+              : items.map(function (item) {
+                  return (
+                    '<article draggable="true" data-drag-id="' + escapeHtml(item.id) + '" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm cursor-grab active:cursor-grabbing">' +
+                      renderCardBody(item, true) +
+                    '</article>'
+                  );
+                }).join('');
+
+            return (
+              '<section data-drop-level="' + lvl + '" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md min-h-96">' +
+                '<header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-outline-variant">' +
+                  '<h2 class="font-headline text-headline-md text-on-surface">' + escapeHtml(levelNames[lvl]) + '</h2>' +
+                  '<span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest text-on-surface font-mono text-mono-md tabular-nums">' + items.length + '</span>' +
+                '</header>' +
+                '<div class="flex flex-col gap-gutter-sm">' + cardsHtml + '</div>' +
+              '</section>'
+            );
+          }).join('');
+          boardViewEl.innerHTML = boardHtml;
+        }
+      }
+
+      function switchView(view) {
+        state.view = view;
+        if (view === 'list') {
+          listViewEl.hidden = false;
+          boardViewEl.hidden = true;
+          viewListBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm';
+          viewBoardBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm';
+          viewListBtn.setAttribute('aria-selected', 'true');
+          viewBoardBtn.setAttribute('aria-selected', 'false');
+        } else {
+          listViewEl.hidden = true;
+          boardViewEl.hidden = false;
+          viewBoardBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm';
+          viewListBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm';
+          viewBoardBtn.setAttribute('aria-selected', 'true');
+          viewListBtn.setAttribute('aria-selected', 'false');
+        }
+      }
+
+      viewListBtn.addEventListener('click', function () { switchView('list'); });
+      viewBoardBtn.addEventListener('click', function () { switchView('board'); });
+
+      searchInput.addEventListener('input', function () {
+        state.search = searchInput.value;
+        render();
+      });
+
+      document.querySelectorAll('.filter-status-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.filterStatus = btn.getAttribute('data-filter-status');
+          document.querySelectorAll('.filter-status-btn').forEach(function (b) {
+            if (b === btn) {
+              b.className = 'filter-status-btn px-gutter-md py-gutter-xs rounded-sm bg-surface-container-highest text-on-surface font-label text-label-sm';
+            } else {
+              b.className = 'filter-status-btn px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:bg-surface-container-high font-label text-label-sm';
+            }
+          });
+          render();
+        });
+      });
+
+      newCardBtn.addEventListener('click', function () {
+        var nextNum = questions.length + 1;
+        questions.unshift({
+          id: 'q' + nextNum,
+          level: 1,
+          status: 'draft',
+          mode: 'Completar palabra',
+          expanded: true,
+          variants: [{ prompt: '', answer: '', hint: '' }]
+        });
+        state.collapsedLevels[1] = false;
+        render();
+      });
+
+      saveBtn.addEventListener('click', function () {
+        saveToast.hidden = false;
+      });
+      closeToastBtn.addEventListener('click', function () {
+        saveToast.hidden = true;
+      });
+
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        var action = btn.getAttribute('data-action');
+        var id = btn.getAttribute('data-id');
+
+        if (action === 'toggle-level') {
+          var lvl = parseInt(btn.getAttribute('data-level'), 10);
+          state.collapsedLevels[lvl] = !state.collapsedLevels[lvl];
+          render();
+        } else if (action === 'toggle-expand') {
+          var item = questions.find(function (q) { return q.id === id; });
+          if (item) {
+            item.expanded = !item.expanded;
+            render();
+          }
+        } else if (action === 'add-variant') {
+          var itemAdd = questions.find(function (q) { return q.id === id; });
+          if (itemAdd) {
+            itemAdd.variants.push({ prompt: '', answer: '', hint: '' });
+            render();
+          }
+        } else if (action === 'remove-variant') {
+          var vidx = parseInt(btn.getAttribute('data-vidx'), 10);
+          var itemRem = questions.find(function (q) { return q.id === id; });
+          if (itemRem && itemRem.variants.length > 1) {
+            itemRem.variants.splice(vidx, 1);
+            render();
+          }
+        }
+      });
+
+      document.addEventListener('change', function (e) {
+        var el = e.target.closest('[data-action]');
+        if (!el) return;
+        var action = el.getAttribute('data-action');
+        var id = el.getAttribute('data-id');
+        var item = questions.find(function (q) { return q.id === id; });
+        if (!item) return;
+
+        if (action === 'move-level') {
+          item.level = parseInt(el.value, 10);
+          render();
+        } else if (action === 'edit-meta') {
+          var field = el.getAttribute('data-field');
+          item[field] = el.value;
+          if (field === 'status' || field === 'mode') render();
+        }
+      });
+
+      document.addEventListener('input', function (e) {
+        var el = e.target.closest('[data-action="edit-variant"]');
+        if (!el) return;
+        var id = el.getAttribute('data-id');
+        var vidx = parseInt(el.getAttribute('data-vidx'), 10);
+        var field = el.getAttribute('data-field');
+        var item = questions.find(function (q) { return q.id === id; });
+        if (item && item.variants[vidx]) {
+          item.variants[vidx][field] = el.value;
+        }
+      });
+
+      // Drag and drop on Tablero columns
+      boardViewEl.addEventListener('dragstart', function (e) {
+        var card = e.target.closest('[data-drag-id]');
+        if (!card) return;
+        state.draggedId = card.getAttribute('data-drag-id');
+        if (e.dataTransfer) e.dataTransfer.effectAllowed = 'move';
+      });
+
+      boardViewEl.addEventListener('dragover', function (e) {
+        var col = e.target.closest('[data-drop-level]');
+        if (!col) return;
+        e.preventDefault();
+      });
+
+      boardViewEl.addEventListener('drop', function (e) {
+        var col = e.target.closest('[data-drop-level]');
+        if (!col || !state.draggedId) return;
+        e.preventDefault();
+        var targetLevel = parseInt(col.getAttribute('data-drop-level'), 10);
+        var item = questions.find(function (q) { return q.id === state.draggedId; });
+        state.draggedId = null;
+        if (item && item.level !== targetLevel) {
+          item.level = targetLevel;
+          render();
+        }
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+/.amplify/
+amplify.local.json
+.secrets/
+*.tsbuildinfo
+.env*
+!.env.local.example
+.tmp-research/
+.local-data/
+
+/amplify.local.json
+outputs/
+content/*.before-*.json
+content/sugerencias.json

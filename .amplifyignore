@@ -1,0 +1,17 @@
+/.env*
+!/.env.local.example
+/.next/
+/.amplify/
+/node_modules/
+/outputs/
+/.local-data/
+/scripts/
+/.agents/
+/AGENTS.md
+/QTTs _ MVP del juego.md
+/encargo-integracion-mascota.md
+/yiguirro-demo.html
+/yiguirro-modular.svg
+/content/*.before-*.json
+/content/sugerencias.json
+/**/*.test.ts
